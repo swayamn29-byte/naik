@@ -1,4 +1,4 @@
 # naik
 this is my first repository
 <br>
-Author - Swayam Naik
+Author - Swayam Naik (shinyMonster)
